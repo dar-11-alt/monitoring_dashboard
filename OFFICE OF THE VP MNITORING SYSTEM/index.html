@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VP Academic Affairs Monitoring Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+  <img src="IMG/PROFILE.jpg" class="logo-c" >
+  <h2>Dr. Erwin G. Salvatierra </h2>
+  <p class="subtitle">Vice President for Student and External Office</p>
+  
+  <div class="menu-box" onclick="showSection('dashboard')">
+    <a href="#">DASHBOARD</a>
+  </div>
+
+  <div class="menu-box" onclick="showSection('schools')">
+    <a href="#">SCHOOLS</a>
+  </div>
+
+  <div class="menu-box"onclick="showSection('offices')">
+    <a href="#">OFFICES</a>
+  </div>
+
+  <div class="menu-box logout">
+    <a href="logout.html">LOGOUT</a>
+  </div>
+</div>
+
+  <!-- Main Content -->
+  <div class="main">
+
+    <!-- Header -->
+    <div class="header">
+      <h1>Office of the Vice President for Academic Affairs and Lifelong Learning </h1>
+      <img src="IMG/BIPSU.jpg" class="logo-a" style="align-self: last baseline stretch;">
+    </div>
+
+    <!-- Dashboard Section -->
+    <!-- Analytics Report Section -->
+<section id="dashboard" class="content-section active">
+
+  <div class="summary-box">
+  <h3>👨‍🏫 School Monitoring Summary</h3>
+
+  <div class="analytics-grid">
+
+        <!-- Faculty Monitoring Summary -->
+  <div class="faculty-item expandable " onclick="toggleLock(this)">
+    <div class="stat-row  highlight " >
+        <span>Total Schools</span>
+        <span id="totalSchools">0</span>
+    </div>
+
+    <div class="faculty-details">
+        <div class="stat-row hh">
+            <span>School of Technologies and Computer Studies</span>
+            <span id="">
+              <img src="IMG/STCS.jpg" alt="Faculty Logo" class="logo-d">
+            </span>
+        </div>
+        <div class="stat-row hh">
+            <span>School of Engineering</span>
+            <span id="">
+              <img src="IMG/ENG.jpg" alt="Faculty Logo" class="logo-d">
+            </span>
+        </div>
+        <div class="stat-row hh">
+            <span>School of Teachers Education</span>
+            <span id="">
+              <img src="IMG/" alt="Faculty Logo" class="logo-d">
+            </span>
+        </div>
+        <div class="stat-row hh">
+            <span>School of Arts and Sciences</span>
+            <span id="">
+              <img src="IMG/SAS.jpg" alt="Faculty Logo" class="logo-d">
+            </span>
+        </div>
+        <div class="stat-row hh">
+            <span>School of Criminal and Justice Education</span>
+            <span id="">
+              <img src="IMG/SCJE.jpg" alt="Faculty Logo" class="logo-d">
+            </span>
+        </div>
+        <div class="stat-row hh">
+            <span>School of Management and Enterprenuership</span>
+            <span id="">
+              <img src="IMG/SME.jpg" alt="Faculty Logo" class="logo-d">
+            </span>
+        </div>
+        <div class="stat-row hh">
+            <span>School of Nursing and Healtk Sciences</span>
+            <span id="">
+              <img src="IMG.jpg" alt="Faculty Logo" class="logo-d">
+            </span>
+        </div>
+       
+    </div>
+</div>
+
+  <div class="faculty-item expandable" onclick="toggleLock(this)">
+    
+    <div class="stat-row highlight">
+        <span>Total Number of Faculty</span>
+        <span id="totalFaculty">0</span>
+    </div>
+
+    <div class="faculty-details scrollable">
+        <div class="stat-row">
+            <span>Male Faculty</span>
+            <span id="maleFacultyCount">0</span>
+        </div>
+
+        <div class="stat-row">
+            <span>Female Faculty</span>
+            <span id="femaleFacultyCount">0</span>
+        </div>
+
+    <div class="stat-row high">
+      <span> Faculty Status</span>
+    </div>
+    <div class="stat-row sats">
+        <span>Part-Time Contract</span>
+        <span id="facultyParttime">0</span>
+    </div>
+
+    <div class="stat-row"> 
+        <span>Male</span>
+        <span id="parttimeMale">0</span>
+    </div>
+
+    <div class="stat-row"> 
+        <span>Female</span>
+        <span id="parttimeFemale">0</span>
+    </div>
+
+
+    <div class="stat-row sats">
+        <span>Part-Timers with Mother Agency</span>
+        <span id="facultyParttime">0</span>
+    </div>
+
+    <div class="stat-row"> 
+        <span>Male</span>
+        <span id="PartimeMale">0</span>
+    </div>
+
+    <div class="stat-row"> 
+        <span>Female</span>
+        <span id="PartimeFemale">0</span>
+    </div>
+
+    <div class="stat-row sats">
+        <span>Regular </span>
+        <span id="facultyRegular">0</span>
+    </div>
+
+    <div class="stat-row"> 
+        <span>Male</span>
+        <span id="RegularMale">0</span>
+    </div>
+
+    <div class="stat-row"> 
+        <span>Female</span>
+        <span id="RegularFemale">0</span>
+    </div>
+
+    </div>
+  </div>
+
+
+
+
+<div class="faculty-item expandable" onclick="toggleLock(this)">
+    <div class="stat-row highlight">
+        <span>Faculty on Leave</span>
+        <span id="facultyLeave">0</span>
+    </div>
+
+    <div class="faculty-details">
+        <div class="stat-row hh">
+            <span>School of Technologies and Computer Studies</span>
+            <span id="stcsOnleave">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Male</span>
+          <span id="stcsMale">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Female</span>
+          <span id="stcsFemale">0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Engineering</span>
+            <span id="engStudents">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Male</span>
+          <span id="engMale">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Female</span>
+          <span id="engFemale">0</span>
+        </div>
+        
+        <div class="stat-row hh">
+            <span>School of Teachers Education</span>
+            <span id="stedStudents">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Male</span>
+          <span id="stedMale">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Female</span>
+          <span id="stedFemale">0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Arts and Sciences</span>
+            <span id="sasStudents">  0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Male</span>
+          <span id="sasMale">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Female</span>
+          <span id="sasFemale">0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Criminal and Justice Education</span>
+            <span id="scjeStudents">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Male</span>
+          <span id="scjeMale">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Female</span>
+          <span id="scjeFemale">0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Management and Enterprenuership</span>
+            <span id="smeStudents">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Male</span>
+          <span id="smeMale">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Female</span>
+          <span id="smeFemale">0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Nursing and Health Sciences</span>
+            <span id="snsStudents">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Male</span>
+          <span id="snsMale">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Female</span>
+          <span id="snsFemale">0</span>
+        </div>
+
+      </div>
+</div>
+
+    <div class="faculty-item expandable" onclick="toggleLock(this)">
+        <div class="stat-row highlight">
+            <span>Total Number of Students</span>
+            <span id="totalStudentsCount">0</span>
+        </div>
+
+      <div class="faculty-details">
+        <div class="stat-row hh">
+            <span>School of Technologies and Computer Studies</span>
+            <span id="stcsStudents">  0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Male</span>
+          <span id="stcsMale">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Female</span>
+          <span id="stcsFemale">0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Engineering</span>
+            <span id="engStudents">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Male</span>
+          <span id="engMale">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Female</span>
+          <span id="engFemale">0</span>
+        </div>
+        
+        <div class="stat-row hh">
+            <span>School of Teachers Education</span>
+            <span id="stedStudents">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Male</span>
+          <span id="stedMale">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Female</span>
+          <span id="stedFemale">0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Arts and Sciences</span>
+            <span id="sasStudents">  0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Male</span>
+          <span id="sasMale">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Female</span>
+          <span id="sasFemale">0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Criminal and Justice Education</span>
+            <span id="scjeStudents">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Male</span>
+          <span id="scjeMale">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Female</span>
+          <span id="scjeFemale">0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Management and Enterprenuership</span>
+            <span id="smeStudents">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Male</span>
+          <span id="smeMale">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Female</span>
+          <span id="smeFemale">0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Nursing and Health Sciences</span>
+            <span id="snsStudents">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Male</span>
+          <span id="snsMale">0</span>
+        </div>
+
+        <div class="stat-row"> 
+          <span>Female</span>
+          <span id="snsFemale">0</span>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="faculty-item expandable" onclick="toggleLock(this)">
+      <div class="stat-row highlight">
+          <span>Total Number of Classrooms</span>
+          <span id="totalClassroomsCount">0</span>
+      </div>
+
+    <div class="faculty-details">
+        <div class="stat-row hh">
+            <span>School of Technologies and Computer Studies</span>
+            <span id="stcsStudents">  0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Engineering</span>
+            <span id="engClassroom">  0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Teachers Education</span>
+            <span id="stedClassroom">  0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Arts and Sciences</span>
+            <span id="sasClassroom">  0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Criminal and Justice Education</span>
+            <span id="scjeClassroom">  0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Management and Entrepreneurship</span>
+            <span id="smeClassroom">  0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Nursing and Health Sciences</span>
+            <span id="snhsClassroom">  0</span>
+        </div>
+
+    </div>
+  </div>
+
+    <div class="faculty-item expandable" onclick="toggleLock(this)">
+      <div class="stat-row highlight">
+          <span>Total Number of Classes</span>
+          <span id="totalClassesCount">0</span>
+    </div>
+
+    <div class="faculty-details">
+        <div class="stat-row hh">
+            <span>School of Technologies and Computer Studies</span>
+            <span id="stcsStudents">  0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Engineering</span>
+            <span id="engClassroom">  0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Teachers Education</span>
+            <span id="stedClassroom">  0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Arts and Sciences</span>
+            <span id="sasClassroom">  0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Criminal and Justice Education</span>
+            <span id="scjeClassroom">  0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Management and Entrepreneurship</span>
+            <span id="smeClassroom">  0</span>
+        </div>
+
+        <div class="stat-row hh">
+            <span>School of Nursing and Health Sciences</span>
+            <span id="snhsClassroom">  0</span>
+        </div>
+
+    </div>
+
+    
+  </div>
+
+  
+</div>
+
+</div>
+
+  <div class="analytics-box">
+  <h3>📊 Academic Analytics Report</h3>
+
+        <div class="analytics-grid">
+
+          <div class="analytics-item">
+            <h4>📌 Accomplishment Reports</h4>
+            <p><span id="Category">0</span> Submitted</p>
+          </div>
+
+          <div class="analytics-item">
+            <h4>🏛 Accreditation Status</h4>
+            <p><span id="accreditationStatus">0</span> Programs Ongoing</p>
+          </div>
+
+          <div class="analytics-item">
+            <h4>💰 Budget Proposals</h4>
+            <p><span id="budgetProposals">0</span> Approved</p>
+          </div>
+
+          <div class="analytics-item">
+            <h4>⭐ Performance Reviews</h4>
+            <p><span id="performanceReviews">0</span> Completed</p>
+          </div>
+
+          <div class="analytics-item">
+            <h4>📚 Curriculum Revision</h4>
+            <p><span id="curriculumRevision">0</span> In Progress</p>
+          </div>
+
+          <div class="analytics-item">
+            <h4>🧑‍🏫 Professional Reviews Conducted</h4>
+            <p><span id="professionalReviews">0</span> Sessions Done</p>
+          </div>
+        </div>
+  </div>
+
+  
+
+
+</section>
+
+
+
+
+
+    <!-- Schools Section -->
+    <section id="schools" class="content-section">
+      <h2>Schools Monitoring</h2>
+
+      <div class="school-list">
+
+        <div class="school-card">
+          <img src="IMG/STCS.jpg" class="logo-b">
+          <h3>School of Technology and Computer Stuies</h3>
+          <button onclick="openSheet('https://docs.google.com/spreadsheets/d/11gjcIp-8IoBPi-lguYQq2ylIJnEoIioxLo3KOcshiEE/edit?fbclid=IwY2xjawQSGnBleHRuA2FlbQIxMABicmlkETJwSjB2aDJTaFk5RThYa1BXc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHvUEoBtYsgq4fqaVv4-0T_Dd7YM37bFvhrvDEaxY-rweZD8z_egzjqcE-5JO_aem_YARu_W6afRc2cGwnec8PXw&hl=en_US&gid=525745083#gid=525745083')">
+            Open Checklist Sheet
+          </button>
+        </div>
+
+        <div class="school-card">
+          <img src="IMG/SME.jpg" class="logo-b">
+          <h3>School of Management and Enteprenuership</h3>
+          <button onclick="openSheet('https://docs.google.com/spreadsheets/d/11gjcIp-8IoBPi-lguYQq2ylIJnEoIioxLo3KOcshiEE/edit?fbclid=IwY2xjawQSGnBleHRuA2FlbQIxMABicmlkETJwSjB2aDJTaFk5RThYa1BXc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHvUEoBtYsgq4fqaVv4-0T_Dd7YM37bFvhrvDEaxY-rweZD8z_egzjqcE-5JO_aem_YARu_W6afRc2cGwnec8PXw&hl=en_US&gid=277440426#gid=277440426')">
+            Open Checklist Sheet
+          </button>
+        </div>
+
+        <div class="school-card">
+          <img src="IMG/ENG.jpg" class="logo-b">
+          <h3>School of Engeneering                                            
+          </h3>
+          <button onclick="openSheet('https://docs.google.com/spreadsheets/d/11gjcIp-8IoBPi-lguYQq2ylIJnEoIioxLo3KOcshiEE/edit?fbclid=IwY2xjawQSGnBleHRuA2FlbQIxMABicmlkETJwSjB2aDJTaFk5RThYa1BXc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHvUEoBtYsgq4fqaVv4-0T_Dd7YM37bFvhrvDEaxY-rweZD8z_egzjqcE-5JO_aem_YARu_W6afRc2cGwnec8PXw&hl=en_US&gid=1660857952#gid=1660857952')">
+            Open Checklist Sheet
+          </button>
+        </div>
+
+        <div class="school-card">
+          <img src="IMG/SCJE.jpg" class="logo-b">
+          <h3>School of Criminology</h3>
+          <button onclick="openSheet('https://docs.google.com/spreadsheets/d/EXAMPLE2')">
+            Open Checklist Sheet
+          </button>
+        </div>
+
+        <div class="school-card">
+          <img src="IMG/SAS.jpg" class="logo-b">
+          <h3>School of Arts and Sciences</h3>
+          <button onclick="openSheet('https://docs.google.com/spreadsheets/d/11gjcIp-8IoBPi-lguYQq2ylIJnEoIioxLo3KOcshiEE/edit?usp=sharinghttps://docs.google.com/spreadsheets/d/11gjcIp-8IoBPi-lguYQq2ylIJnEoIioxLo3KOcshiEE/edit?fbclid=IwY2xjawQSGnBleHRuA2FlbQIxMABicmlkETJwSjB2aDJTaFk5RThYa1BXc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHvUEoBtYsgq4fqaVv4-0T_Dd7YM37bFvhrvDEaxY-rweZD8z_egzjqcE-5JO_aem_YARu_W6afRc2cGwnec8PXw&hl=en_US&gid=1183288341#gid=1183288341')">
+            Open Checklist Sheet
+          </button>
+        </div>
+
+        <div class="school-card">
+          <img src="IMG/SNHS.jpg" class="logo-b">
+          <h3>School of Nursing and Health Sciences</h3>
+          <button onclick="openSheet('https://docs.google.com/spreadsheets/d/11gjcIp-8IoBPi-lguYQq2ylIJnEoIioxLo3KOcshiEE/edit?fbclid=IwY2xjawQSGnBleHRuA2FlbQIxMABicmlkETJwSjB2aDJTaFk5RThYa1BXc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHvUEoBtYsgq4fqaVv4-0T_Dd7YM37bFvhrvDEaxY-rweZD8z_egzjqcE-5JO_aem_YARu_W6afRc2cGwnec8PXw&hl=en_US&gid=657306020#gid=657306020')">
+            Open Checklist Sheet
+          </button>
+        </div>
+      
+        <div class="school-card">
+          <img src="IMG/SME.jpg" class="logo-b">
+          <h3>School of Maritime Education</h3>
+          <button onclick="openSheet('https://docs.google.com/spreadsheets/d/11gjcIp-8IoBPi-lguYQq2ylIJnEoIioxLo3KOcshiEE/edit?fbclid=IwY2xjawQSGnBleHRuA2FlbQIxMABicmlkETJwSjB2aDJTaFk5RThYa1BXc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHvUEoBtYsgq4fqaVv4-0T_Dd7YM37bFvhrvDEaxY-rweZD8z_egzjqcE-5JO_aem_YARu_W6afRc2cGwnec8PXw&hl=en_US&gid=845836904#gid=845836904')">
+            Open Checklist Sheet
+          </button>
+        </div>
+      
+        <div class="school-card">
+          <img src="" class="logo-b">
+          <h3> Scool of Teachers Education</h3>
+          <button onclick="openSheet('https://docs.google.com/spreadsheets/d/11gjcIp-8IoBPi-lguYQq2ylIJnEoIioxLo3KOcshiEE/edit?fbclid=IwY2xjawQSGnBleHRuA2FlbQIxMABicmlkETJwSjB2aDJTaFk5RThYa1BXc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHvUEoBtYsgq4fqaVv4-0T_Dd7YM37bFvhrvDEaxY-rweZD8z_egzjqcE-5JO_aem_YARu_W6afRc2cGwnec8PXw&hl=en_US&gid=619850109#gid=619850109')">
+              Open Checklist Sheet
+          </button>
+        
+        </div>
+      </div>
+    </section>
+
+    <!-- Offices Section -->
+    <section id="offices" class="content-section">
+      <h2>Offices Monitoring</h2>
+      <p>This section is for offices under academic affairs.</p>
+
+      <ul class="office-list">
+
+        <div class="office-card">
+          <h3>Office od Advance and Accessible Lifelong Learning</h3>
+          <button onclick="openSheet('https://docs.google.com/spreadsheets/d/1cv64h-LzoNF1Qupcfz_PgxtW5yAWEwZVF0dP0Mb4-YI/edit?usp=sharing')">
+            Open Checklist Sheet
+          </button>
+        </div>
+        
+        <div class="office-card">
+          <h3>Center for Learning Resources</h3>
+          <button onclick="openSheet('https://docs.google.com/spreadsheets/d/1cv64h-LzoNF1Qupcfz_PgxtW5yAWEwZVF0dP0Mb4-YI/edit?usp=sharing')">
+            Open Checklist Sheet
+          </button>
+        </div>
+
+        <div class="office-card">
+          <h3>Office of Teaching, Learning, and Curriculum Effectiveness</h3>
+          <button onclick="openSheet('https://docs.google.com/spreadsheets/d/1cv64h-LzoNF1Qupcfz_PgxtW5yAWEwZVF0dP0Mb4-YI/edit?usp=sharing')">
+            Open Checklist Sheet
+          </button>
+        </div>
+
+        <div class="office-card">
+          <h3>National Service Training Program</h3>
+          <button onclick="openSheet('https://docs.google.com/spreadsheets/d/1cv64h-LzoNF1Qupcfz_PgxtW5yAWEwZVF0dP0Mb4-YI/edit?usp=sharing')">
+            Open Checklist Sheet
+          </button>
+        </div>
+
+
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
